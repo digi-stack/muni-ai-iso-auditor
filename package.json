@@ -1,0 +1,15 @@
+{
+  "name": "muni-ai-iso-auditor",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build --base /muni-ai-iso-auditor/",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.49.0",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest"
+  }
+}
